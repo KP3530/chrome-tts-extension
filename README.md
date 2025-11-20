@@ -14,7 +14,6 @@ Perfect for accessibility, quick reading, studying, and productivity.
 - ✅ **Chunked playback** – handles large text by splitting it into manageable pieces  
 - ✅ **Service worker–based TTS** (Manifest V3 compatible)  
 - ✅ **PDF support** – works on most pages, including many PDFs opened in Chrome  
-- ✅ **Customizable voice settings** (pitch, rate, voiceName)  
 - ✅ **Lightweight & fast** – no external libraries required  
 
 ---
